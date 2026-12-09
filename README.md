@@ -119,27 +119,6 @@ All outputs (plots, GIF, model checkpoint) are saved to `results/`.
 --save_dir      Output directory               [default: results]
 ```
 
----
-
-## Architecture
-
-```
-Input: t ∈ ℝ
-  │
-  ▼
-Linear(1 → H) + Tanh
-  │
-  ▼   × (n_layers - 1)
-Linear(H → H) + Tanh
-  │
-  ▼
-Linear(H → 1)
-  │
-  ▼
-Output: x̂(t) ∈ ℝ
-```
-
-**Xavier initialisation** · **Adam optimiser** · **ReduceLROnPlateau** scheduler · **Gradient clipping** (max norm 1.0)
 
 ---
 
@@ -147,13 +126,6 @@ Output: x̂(t) ∈ ℝ
 
 $$\mathcal{L} = \underbrace{\frac{1}{N}\sum_{i=1}^N \left[\ddot{x}(t_i) + 2\gamma\dot{x}(t_i) + \omega_0^2 x(t_i)\right]^2}_{\text{physics residual}} + \lambda_{\text{IC}}\underbrace{\left[(x(0)-1)^2 + (\dot{x}(0))^2\right]}_{\text{initial conditions}}$$
 
----
-
-## Run Tests
-
-```bash
-pytest tests/ -v
-```
 
 ---
 
