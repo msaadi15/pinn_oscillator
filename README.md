@@ -1,7 +1,7 @@
 #  PINN — Oscillateur Harmonique Amorti
 
 <p align="center">
-  <img src="assets/training.gif" alt="PINN training animation" width="780"/>
+  <img src="results/training.gif" alt="PINN training animation" width="780"/>
 </p>
 
 
@@ -48,8 +48,8 @@ $$\ddot{x}(t) + 2\gamma\,\dot{x}(t) + \omega_0^2\,x(t) = 0, \quad x(0)=1,\;\dot{
 
 <table>
 <tr>
-<td><img src="assets/solution.png" width="420" alt="PINN vs exact solution"/></td>
-<td><img src="assets/loss.png" width="380" alt="Training loss curves"/></td>
+<td><img src="results/solution.png" width="420" alt="PINN vs exact solution"/></td>
+<td><img src="results/loss.png" width="380" alt="Training loss curves"/></td>
 </tr>
 <tr>
 <td align="center"><i>PINN prediction vs analytical solution</i></td>
@@ -75,7 +75,6 @@ pinn_oscillator/
 │   └── test_pinn.py  ← Pytest unit tests
 │
 ├── results/          ← Generated outputs (model, plots, GIF)
-├── assets/           ← README assets (GIF, images)
 ├── main.py           ← CLI entry point
 └── requirements.txt
 ```
